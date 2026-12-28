@@ -4,6 +4,22 @@
 
 This repository contains my coursework for Automated Software Testing. I used Python and pytest to check how programs handle valid inputs, invalid inputs, and edge cases. I also practiced isolating tests with mocks and running the same test with different data.
 
+## Repository Structure
+
+```text
+st211-quizzes-6705142036/
+├── week3_exercise/
+├── week4_exercise/
+├── week5_exercise/
+├── Lab_exercise/
+├── Lab6/
+├── week7/
+├── Lab7/
+├── week8_exercise/
+├── .gitignore
+└── README.md
+```
+
 ## Coursework
 
 | Folder | Topics |
@@ -25,3 +41,5 @@ With Python and pytest installed, open one folder at a time and run `python -m p
 cd week8_exercise
 python -m pytest
 ```
+
+To see a separate result for each login case in [logins.csv](week8_exercise/logins.csv), run `python -m pytest -v test_csv_driven.py` from the same folder.
