@@ -1,0 +1,11 @@
+from unittest.mock import Mock
+
+
+def test_side_effect_exception():
+    mock = Mock()
+
+    mock.login.side_effect = RuntimeError(
+        "Invalid credentials"
+    )
+
+    mock.login()
