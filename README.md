@@ -1,15 +1,27 @@
-# Automated Software Testing
+# 192-211 Automated Software Testing
 
-Course code: 192-211
+**Hnin Ei Ei Win** · Student ID 6705142036
 
-Name: Hnin Ei Ei Win
+This repository contains my coursework for Automated Software Testing. I used Python and pytest to check how programs handle valid inputs, invalid inputs, and edge cases. I also practiced isolating tests with mocks and running the same test with different data.
 
-Student ID: 6705142036
+## Coursework
 
-## Class Exercises
+| Folder | Topics |
+| --- | --- |
+| [Week 3](week3_exercise/) | Tested bank transactions and grades, then explored how sharing an account can make tests depend on their order. |
+| [Week 4](week4_exercise/) | Checked email and age validation, compared floating-point values, and tested shopping cart totals. |
+| [Week 5](week5_exercise/) | Organized tests into classes and used pytest markers to group tests, skip cases, and flag expected failures. |
+| [Mock exercises](Lab_exercise/) | Used mocks to return different values on successive calls and simulate exceptions. |
+| [Lab 6](Lab6/) | Patched email delivery and weather readings, then verified how often failed payments were retried. |
+| [Week 7](week7/) | Tested discounts and factorials with multiple inputs and gave each case a descriptive ID. |
+| [Lab 7](Lab7/) | Compared access permissions for active and inactive users and wrote tests for shipping fees and free shipping. |
+| [Week 8](week8_exercise/) | Loaded test cases from CSV and JSON files and used fixtures to simulate different browsers. |
 
-The `class_exercises/` folder contains Python class exercises and their tests:
+## Running the tests
 
-- Bank exercise: `bank.py` and `test_bank.py`
-- Grades exercise: `grades.py` and `test_grades.py`
-- Dependent and independent tests: `test_dependent.py` and `test_independent.py`
+With Python and pytest installed, open one folder at a time and run `python -m pytest`. This example starts in the repository root and runs Week 8.
+
+```powershell
+cd week8_exercise
+python -m pytest
+```
