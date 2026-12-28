@@ -16,6 +16,7 @@ st211-quizzes-6705142036/
 ├── week7/
 ├── Lab7/
 ├── week8_exercise/
+├── roman_conversion/
 ├── .gitignore
 └── README.md
 ```
@@ -32,6 +33,7 @@ st211-quizzes-6705142036/
 | [Week 7](week7/) | Tested discounts and factorials with multiple inputs and gave each case a descriptive ID. |
 | [Lab 7](Lab7/) | Compared access permissions for active and inactive users and wrote tests for shipping fees and free shipping. |
 | [Week 8](week8_exercise/) | Loaded test cases from CSV and JSON files and used fixtures to simulate different browsers. |
+| [Roman numeral conversion](roman_conversion/) | Converted Roman numerals to integers from 1 to 3999 and wrote [11 tests](roman_conversion/readme.md#running-the-tests) for valid numerals, boundary values, and invalid inputs. |
 
 ## Running the tests
 
