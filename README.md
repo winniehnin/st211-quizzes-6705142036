@@ -8,17 +8,108 @@ This repository contains my coursework for Automated Software Testing. I used Py
 
 ```text
 st211-quizzes-6705142036/
-├── week3_exercise/
-├── week4_exercise/
-├── week5_exercise/
-├── Lab_exercise/
-├── Lab6/
-├── week7/
-├── Lab7/
-├── week8_exercise/
-├── roman_conversion/
-├── .gitignore
-└── README.md
+├── week3_exercise/                     # Test design and independence
+│   ├── bank.py                         # Deposits, withdrawals and balances
+│   ├── grades.py                       # Score to letter grade conversion
+│   ├── test_bank.py                    # Bank account operations
+│   ├── test_dependency.py              # Tests sharing a single account
+│   ├── test_grades.py                  # Grade boundaries
+│   ├── test_independent.py             # Fresh account for each test
+│   └── test_names.py                   # Descriptive test names for bank operations
+│
+├── week4_exercise/                     # Assertions and validation
+│   ├── README.md                       # Week 4 guide
+│   ├── shopping.py                     # Shopping cart operations
+│   ├── test_collections.py             # List, dictionary and set comparisons
+│   ├── test_floats.py                  # Floating-point comparisons
+│   ├── test_negative.py                # Invalid emails and ages
+│   ├── test_positive.py                # Valid emails and ages
+│   ├── test_shopping.py                # Item counts and cart totals
+│   └── validators.py                   # Email and age validation rules
+│
+├── week5_exercise/                     # Test organization and markers
+│   ├── README.md                       # Week 5 guide
+│   ├── pytest.ini                      # Test discovery and strict marker settings
+│   ├── shopping.py                     # Shopping cart implementation
+│   ├── test_collections.py             # Collection assertions
+│   ├── test_conditional.py             # Skip when /etc/hosts is missing
+│   ├── test_floats.py                  # Approximate equality with pytest.approx
+│   ├── test_makers.py                  # Smoke, slow and regression markers
+│   ├── test_shopping.py                # Cart tests grouped in a class
+│   ├── test_skips.py                   # Unconditional and version-based skips
+│   ├── test_strict.py                  # Unregistered marker example
+│   └── test_xfail.py                   # Expected failures and unexpected passes
+│
+├── Lab_exercise/                       # Mock return values and side effects
+│   ├── test_comparison.py              # Uppercase conversion through a mock
+│   ├── test_mock_basics.py             # Basic mock behavior
+│   ├── test_return_value.py            # Fixed return value
+│   ├── test_side_effect_exception.py   # Simulated login exception
+│   ├── test_side_effect_function.py    # Double an input with a callback
+│   └── test_side_effect_list.py        # Different responses on successive calls
+│
+├── Lab6/                               # Mocking and patching dependencies
+│   ├── date_utils.py                   # Report names based on the year
+│   ├── notifications.py                # Welcome email delivery
+│   ├── payment.py                      # Payment gateway and order processing
+│   ├── retry.py                        # Retry logic for failed charges
+│   ├── test_date_utils.py              # Report name with a patched year
+│   ├── test_mock_basics.py             # Mock calls, attributes and return values
+│   ├── test_mock_exceptions.py         # Payment gateway failure
+│   ├── test_mock_time.py               # Fixed timestamp for repeatable tests
+│   ├── test_notifications.py           # Verify email calls without sending mail
+│   ├── test_patch_decorator.py         # Patch temperatures with decorators
+│   ├── test_patch_method.py            # Replace a payment gateway method
+│   ├── test_payment.py                 # Order processing with a mock gateway
+│   ├── test_problem.py                 # Weather test using random temperatures
+│   ├── test_retry.py                   # Retry success and three failed attempts
+│   ├── test_return_values.py           # Multiple mock responses
+│   ├── test_side_effect_func.py        # Responses based on function arguments
+│   ├── test_solution_preview.py        # Hot and freezing weather cases
+│   ├── test_verify_calls.py            # Call counts and arguments
+│   ├── test_verify_payment.py          # Charge amounts and invalid payments
+│   └── weather.py                      # Temperature readings and descriptions
+│
+├── week7/                              # Parametrized tests
+│   ├── .gitignore                      # Python cache and environment exclusions
+│   ├── README.md                       # Week 7 guide
+│   ├── discount.py                     # Discount calculation and validation
+│   ├── mathutils.py                    # Factorial and even-number functions
+│   ├── test_custom_ids.py              # Custom IDs for user cases
+│   ├── test_default_ids.py             # Default pytest IDs for user cases
+│   ├── test_discount.py                # Discounts across prices and percentages
+│   ├── test_discount_errors.py         # Invalid discount percentages
+│   ├── test_factorial.py               # Factorials for multiple inputs
+│   ├── test_multi.py                   # Combinations of two parameters
+│   ├── test_param.py                   # Even and odd inputs
+│   ├── test_param_ids.py               # Named discount cases
+│   └── test_param_marks.py             # Expected failure for one parameter set
+│
+├── Lab7/                               # Access control and shipping rules
+│   ├── access.py                       # Access by role and account status
+│   ├── test_access_complete.py         # All four role and status combinations
+│   ├── test_access_weak.py             # Two basic access cases
+│   └── test_shipping_complete.py       # Shipping fees, surcharges and eligibility
+│
+├── week8_exercise/                     # Data files and parametrized fixtures
+│   ├── README.md                       # Week 8 guide
+│   ├── logins.csv                      # Login inputs and expected results
+│   ├── test_browsers.py                # Simulated browser setup and teardown
+│   ├── test_cases.json                 # Text inputs and expected uppercase values
+│   ├── test_csv_driven.py              # Login tests loaded from CSV
+│   ├── test_data_driven.py             # Uppercase tests loaded from JSON
+│   ├── test_param_fixture.py           # Database types supplied by a fixture
+│   ├── test_solution_preview.py        # Patched weather readings
+│   ├── validate.py                     # Login validation rules
+│   └── weather.py                      # Temperature readings and descriptions
+│
+├── roman_conversion/                   # Roman numeral conversion
+│   ├── readme.md                       # Examples and pytest instructions
+│   ├── roman.py                        # Validate and convert numerals from I to MMMCMXCIX
+│   └── test_roman.py                   # 11 tests for valid values, limits and invalid inputs
+│
+├── .gitignore                          # Python cache and environment exclusions
+└── README.md                           # Coursework overview and test commands
 ```
 
 ## Coursework
